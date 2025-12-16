@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Trần Khiết Lôi</title>
+  <meta name="description" content="Portfolio cá nhân - Fullstack / Backend .NET Developer" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body id="top">
+  <!-- Glow background -->
+  <div class="bg">
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top">Khiết Lôi <span class="brand__dot"></span></a>
+
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Dark/Light">
+          🌙
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Open menu" title="Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="container ">
+    <section class="hero">
+      <div class="hero__left reveal">
+     
+        <h1 class="hero__title">
+          Backend<br/>
+          <span class="grad">
+         
+
+            <span id ="typing"></span><span class = "curson">|</span>
+          </span>
+        </h1>
+
+        <p class="hero__subtitle reveal">
+         Computer Science Student<br/>
+          Creating modern interfaces, clean backend services, and reliable solutions.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#portfolio">My Projects</a>
+          <a class="btn btn--ghost" href="#contact">Contact Me</a>
+          <a class="mini" href="./assets/TranKhietLoi_CV.pdf" target="_blank">
+          Curriculum Vitae (CV)
+          </a>
+        </div>
+
+        <div class="social">
+          <a class="social__btn" href="https://github.com/KhietLoi" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+          
+          <a class="social__btn" href="mailto:khietloi2004@email.com" aria-label="Email">@</a>
+        </div>
+      </div>
+
+      <div class="hero__right reveal">
+        <div class="card card--hero">
+          <div class="card__top">
+            <span class="chip">.NET</span>
+            <span class="chip">ASP.NET Core</span>
+            <span class="chip">SQL Server</span>
+          </div>
+
+          <!-- Simple inline illustration (no asset needed) -->
+          <svg class="illus illus--anim reveal" viewBox="0 0 520 360" fill="none"
+  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developer illustration">
+  <defs>
+    <linearGradient id="g1" x1="100" y1="20" x2="420" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(390 120) rotate(90) scale(110)">
+      <stop stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feColorMatrix in="b" type="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 0.9 0" />
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <linearGradient id="shine" x1="60" y1="40" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card -->
+  <rect x="40" y="40" width="440" height="280" rx="40"
+    fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.10)"/>
+
+  <!-- Shine -->
+  <path d="M70 70c120-40 160-30 220 20 35 28 60 60 90 80 30 20 65 25 95 20V70c-60-25-120-30-170-25-60 6-105 20-235 25Z"
+    fill="url(#shine)" opacity="0.9"/>
+
+  <!-- Big glow behind orb -->
+  <circle cx="390" cy="120" r="88" fill="url(#glow)" opacity="0.9"/>
+
+  <!-- Orb -->
+  <g class="orb" filter="url(#softGlow)">
+    <circle cx="390" cy="120" r="62" fill="url(#g1)" opacity="0.95"/>
+    <circle cx="372" cy="102" r="14" fill="white" opacity="0.18"/>
+  </g>
+
+  <!-- "UI lines" -->
+  <rect class="line l1" x="90" y="110" width="220" height="28" rx="14" fill="rgba(255,255,255,0.07)"/>
+  <rect class="line l2" x="90" y="155" width="260" height="20" rx="10" fill="rgba(255,255,255,0.055)"/>
+  <rect class="line l3" x="90" y="190" width="200" height="20" rx="10" fill="rgba(255,255,255,0.055)"/>
+
+  <!-- Button -->
+  <g class="btn">
+    <rect x="90" y="240" width="170" height="40" rx="20"
+      fill="rgba(139,92,246,0.22)" stroke="rgba(139,92,246,0.62)"/>
+    <path d="M120 260h90" stroke="rgba(255,255,255,0.85)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="220" cy="260" r="3" fill="rgba(255,255,255,0.7)"/>
+  </g>
+
+  <!-- Small decorative dots -->
+  <g class="dots" opacity="0.7">
+    <circle cx="115" cy="92" r="2" fill="rgba(255,255,255,0.35)"/>
+    <circle cx="140" cy="92" r="2" fill="rgba(34,211,238,0.55)"/>
+    <circle cx="165" cy="92" r="2" fill="rgba(139,92,246,0.55)"/>
+  </g>
+
+  <!-- Diagonal stroke -->
+  <path class="stroke" d="M345 260c30-10 60-40 70-70"
+    stroke="rgba(255,255,255,0.22)" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Tiny code icon -->
+  <g class="code" opacity="0.75">
+    <path d="M360 206l-18 14 18 14" stroke="rgba(255,255,255,0.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M408 206l18 14-18 14" stroke="rgba(255,255,255,0.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M388 200l-10 44" stroke="rgba(34,211,238,0.55)" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
+</div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section__title reveal">
+        <h1>About Me</h1>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="card reveal">
+          <h3>Hello, I'm <span class="grad">Khiết Lôi</span></h3>
+          <p>
+              Final-year Computer Science student at Ton Duc Thang University, specializing in Backend .NET (ASP.NET Core Web API, EF Core, SQL Server).
+              Passionate about building clean, scalable APIs and smooth, modern user experiences.
+          </p>
+          <div class="kvs">
+            <div class="kv"><span>Role</span><b>Backend</b></div>
+            <div class="kv"><span>Stack</span><b>.NET • SQL • HTML/CSS • JS</b></div>
+            <div class="kv"><span>Location</span><b>HCMC, VN</b></div>
+            <div class="kv"><span>Status</span><b>Open for Intership</b></div>
+          </div>
+        </div>
+
+       
+        <div class="card card--photo reveal">
+          <img
+            src="assets/profile.jpg"
+            alt="Tran Khiet Loi - Backend .NET Developer"
+            class="profile-img"
+          />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section" id="portfolio">
+      <div class="section__title reveal">
+        <h2>Portfolio Showcase</h2>
+        <p>Explore some projects, certificates, and my tech stack.</p>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat card">
+          <span class="stat__label">Projects</span>
+          <b class="stat__num" data-count="3">0</b>
+          <span class="stat__sub">Finished & ongoing</span>
+        </div>
+        <div class="stat card">
+          <span class="stat__label">Certificates</span>
+          <b class="stat__num" data-count="3">0</b>
+          <span class="stat__sub">Courses completed</span>
+        </div>
+        <div class="stat card">
+          <span class="stat__label">Tech Stack</span>
+          <b class="stat__num" data-count="12">0</b>
+          <span class="stat__sub">Tools I use</span>
+        </div>
+      </div>
+
+      <div class="tabs card reveal">
+        <div class="tabs__bar">
+          <button class="tab is-active" data-tab="projects">Projects</button>
+          <button class="tab" data-tab="certs">Certificates</button>
+          <button class="tab" data-tab="stack">Tech Stack</button>
+        </div>
+
+        <div class="tabs__panel is-active" id="tab-projects">
+          <div class="cards">
+            <article class="work">
+              <div class="work__meta reveal">
+                <h3>MovieStream (PhimHay)</h3>
+                <p>
+                  Online movie streaming website with authentication, movie management,
+                  search, pagination, and user interaction features.
+                </p>
+                <div class="tags">
+                  <span class="tag">ASP.NET MVC</span>
+                  <span class="tag">EF Core</span>
+                  <span class="tag">SQL Server</span>
+                  <span class="tag">JWT</span>
+                  <span class="tag">LINQ</span>
+                </div>
+              </div>
+              <div class="work__actions">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/KhietLoi/PhimHay" target="_blank" rel="noreferrer">GitHub</a>
+                <a class="btn btn--primary btn--sm" href="#" target="_blank" rel="noreferrer">Live</a>
+              </div>
+            </article>
+
+
+            <article class="work">
+              <div class="work__meta reveal">
+                <h3>WarehouseMA</h3>
+                 <p>
+                  Warehouse management application supporting goods import/export,
+                  user management, and reporting for internal and rental storage operations.
+                </p>
+                <div class="tags">
+                   <span class="tag">C#</span>
+                  <span class="tag">WinForms</span>
+                  <span class="tag">MySQL</span>
+                  <span class="tag">Stored Procedures</span>
+                  <span class="tag">Google Form API </span>
+                </div>
+              </div>
+              <div class="work__actions">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/KhietLoi/WarehouseMA" target="_blank" rel="noreferrer">GitHub</a>
+                <a class="btn btn--primary btn--sm" href="https://github.com/KhietLoi/WarehouseMA/blob/clean-main/Document/2024.12.04_TDT-N20-WarehouseMA.0-TongKet.pdf" target="_blank" rel="noreferrer">Docs</a>
+              </div>
+            </article>
+
+            <article class="work">
+              <div class="work__meta reveal">
+                <h3>Knee Clinic</h3>
+                 <p>Clinic management (CRUD, schedule, history)</p>
+                <div class="tags">
+                  <span class="tag">Minimal API</span><span class="tag">EF</span><span class="tag">Swagger</span>
+                </div>
+              </div>
+              <div class="work__actions">
+                <a class="btn btn--ghost btn--sm" href="#" target="_blank" rel="noreferrer">GitHub</a>
+                <a class="btn btn--primary btn--sm" href="#" target="_blank" rel="noreferrer">Preview</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="tab-certs">
+          <div class="cards">
+            <article class="work">
+              <div class="work__meta">
+                <h3>ASP.NET Core Web API</h3>
+                <p>REST • DI • Auth • EF Core</p>
+              </div>
+              <div class="work__actions">
+                <a class="btn btn--primary btn--sm" href="#" target="_blank" rel="noreferrer">View</a>
+              </div>
+            </article>
+
+            <article class="work">
+              <div class="work__meta">
+                <h3>SQL for Developers</h3>
+                <p>Queries • Index • Modeling</p>
+              </div>
+              <div class="work__actions">
+                <a class="btn btn--primary btn--sm" href="#" target="_blank" rel="noreferrer">View</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="tab-stack">
+          <div class="tags tags--big">
+            <span class="tag">C#</span><span class="tag">.NET 8</span><span class="tag">ASP.NET Core</span>
+            <span class="tag">EF Core</span><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span>
+            <span class="tag">Redis (basic)</span><span class="tag">Docker</span><span class="tag">Git</span>
+            <span class="tag">Swagger</span><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section__title reveal">
+        <h2>Contact Me</h2>
+        <p>Drop a message and I’ll get back to you soon.</p>
+      </div>
+
+      <div class="grid grid--2 ">
+        <div class="card reveal">
+          <h3>Get in Touch</h3>
+          <form class="form" id="contactForm"
+              action="https://formspree.io/f/meoywjew"
+              method="POST">
+
+            <label>
+              <span>Your Name</span>
+              <input name="name" type="text" placeholder="Nguyễn Văn A" required />
+            </label>
+
+            <label>
+              <span>Your Email</span>
+              <input name="email" type="email" placeholder="you@email.com" required />
+            </label>
+
+            <label>
+              <span>Your Message</span>
+              <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </label>
+
+            <button class="btn btn--primary" type="submit">Send Message</button>
+            <p class="hint" id="sendHint"></p>
+        </form>
+
+        </div>
+
+        <div class="card quick-contact reveal">
+  <h3>Quick Contact</h3>
+
+  <div class="comment-box reveal">
+    <div class="comment ">
+      <b>Typical inquiries</b>
+      <p>Recruiters often ask for my GitHub, CV (PDF), and availability.</p>
+      <span class="muted">Updated recently</span>
+    </div>
+
+    <div class="comment">
+      <b>Response</b>
+      <p>Links are below — feel free to reach out via email or LinkedIn.</p>
+      <span class="muted">— Khiết Lôi</span>
+    </div>
+  </div>
+
+  <div class="contact-mini reveal">
+    <a class="mini" href="mailto:khietloi2004@gmail.com?subject=Backend%20.NET%20Internship%20-%20Tran%20Khiet%20Loi">
+      <span class="mini__icon">📧</span>
+      <span class="mini__text">khietloi2004@gmail.com</span>
+    </a>
+
+    <a class="mini" href="https://github.com/KhietLoi" target="_blank" rel="noreferrer">
+      <span class="mini__icon">🐙</span>
+      <span class="mini__text">github.com/KhietLoi</span>
+    </a>
+
+    <a class="mini" href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer">
+      <span class="mini__icon">💼</span>
+      <span class="mini__text">linkedin.com/in/YOUR_LINKEDIN</span>
+    </a>
+
+    <!-- đổi đường dẫn này thành file CV thật của bạn (vd: /assets/TranKhietLoi_CV.pdf) -->
+   <a class="mini" href="./assets/TranKhietLoi_CV.pdf" target="_blank">
+        👀 View CV
+    </a>
+  </div>
+</div>
+
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> TranKhietLoi. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
